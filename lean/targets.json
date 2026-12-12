@@ -9,5 +9,34 @@
   "harness_revision": "cf9d775bf15aa5f62dc9b0f89fcf0de95401c122",
   "repository": "lean4human/L4H-20261212-230306-CF92-EuclideanRamseySeventeen",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "reading": {
+        "en": {
+          "statement": "Seventeen-term avoidance holds outside a finite set of positive ratios. It holds when the squared ratio is irrational, when its reduced positive fraction satisfies $a+b/50\\ge37$, or when it belongs to $[7/152,179/3600]$.",
+          "title": "Seventeen-term avoidance for almost all spacing ratios",
+          "value": "Seventeen-term avoidance for almost all spacing ratios."
+        },
+        "zh": {
+          "statement": "除有限个正间距比外均可规避蓝色十七项数列。平方比为无理数、其最简正分数满足 $a+b/50\\ge37$，或平方比属于 $[7/152,179/3600]$ 时，结论成立。",
+          "title": "几乎所有间距比的十七项规避",
+          "value": "几乎所有间距比的十七项规避。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Hei Chun Leung",
+          "Chi Hoi Yip"
+        ],
+        "locator": "Theorem 1.2, page 2",
+        "path": "README.md",
+        "prior_credit": "The cited paper proves this statement using the methods at the given locator.",
+        "revision": "00645f230d57c30f40f39e1c802884115c57d5b0",
+        "sha256": "be555f3f862fc1ec41c06b0251950771a9f43be154e8764749a4b8bf2c60d77e"
+      },
+      "state": "preparing",
+      "target_digest": "da1eb3bcb59f8ce36eb63bc7cfce18b473c09d7f2da78725c2e9466672f013b1"
+    }
+  }
 }
