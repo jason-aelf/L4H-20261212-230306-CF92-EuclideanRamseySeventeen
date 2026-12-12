@@ -1,0 +1,25 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "Both interval endpoints and equality in the weighted threshold are included. The interval endpoints come from dividing the blue endpoints by the opposite red endpoints.",
+      "clause": "source-claim",
+      "conclusion": "The target gives seventeen-term avoidance in the three cases and finiteness of all positive ratios for which any dimension fails.",
+      "definitions": "The case predicate is on the squared ratio. It uses irrationality, reduced positive natural fractions, and a closed real interval.",
+      "dependencies": "Irrational, Nat.Coprime, Set.Finite and the Euclidean norm express the statement. Positive ratios have at most one preimage under squaring.",
+      "hypotheses": "A reduced fraction has positive numerator and denominator and coprime entries. Its weighted sum is at least thirty-seven.",
+      "nonvacuity": "A squared ratio of thirty-seven meets the rational threshold with denominator one. There are also positive irrational squared ratios.",
+      "quantifiers": "For every positive ratio in any of the three cases and every positive dimension there is a coloring. The exceptional ratio set is finite.",
+      "scope_and_credit": "Theorem 1.2 and its dimension-independent finite exception proof are due to Leung and Yip in this edition.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "abcc60df851fd23e509595ce5505ffdf5fbd22be2c725088eb171e98cb5e1484",
+  "repository": "lean4human/L4H-20261212-230306-CF92-EuclideanRamseySeventeen",
+  "reviewer_operation": "site-review-sb6lv2rDFpXzsVI7VNDHwVyUPe2F2E6f0ODvq9QvXZc",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "Page 2 Theorem 1.2 gives the three sufficient conditions. Page 6 bounds the possible reduced numerators and denominators independently of dimension, which also supports the target's common finite exceptional set.",
+  "source_digest": "be555f3f862fc1ec41c06b0251950771a9f43be154e8764749a4b8bf2c60d77e",
+  "target_id": "proposition"
+}
