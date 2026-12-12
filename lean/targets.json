@@ -24,6 +24,30 @@
           "value": "几乎所有间距比的十七项规避。"
         }
       },
+      "review": {
+        "boundary_cases": "Check positive dimensions and lengths and the endpoints included by each exact source definition.",
+        "correspondence": {
+          "conclusion": "Seventeen-term avoidance holds outside a finite set of positive ratios. It holds when the squared ratio is irrational, when its reduced positive fraction satisfies $a+b/50\\ge37$, or when it belongs to $[7/152,179/3600]$.",
+          "correspondence": "The frozen target is the closed declaration ramseySeventeen.",
+          "definitions": "Progressions are indexed by their finite length. Squared spacings and circular gaps are those in the cited section.",
+          "hypotheses": "Dimensions, lengths, coefficients and range restrictions are quantified explicitly in the proposition.",
+          "reviewer": "site-review-sb6lv2rDFpXzsVI7VNDHwVyUPe2F2E6f0ODvq9QvXZc",
+          "scope": "Theorem 1.2, page 2",
+          "source_statement": "Theorem 1.2. For every positive integer $n$, $\\mathbb{E}^{n}\\not\\to(\\ell_{3},\\alpha\\ell_{17})$ for all but finitely many $\\alpha>0$. More precisely, this holds whenever $\\alpha^{2}$ is irrational, or $\\alpha^{2}=a/b$ in lowest terms with $a+b/50\\geq 37$, or $\\frac{7}{152}\\leq\\alpha^{2}\\leq\\frac{179}{3600}.$"
+        },
+        "dependencies": "The admitted Mathlib real, finite-set and Euclidean-space definitions.",
+        "domains": "Dimensions, lengths, coefficients and range restrictions are quantified explicitly in the proposition.",
+        "evidence": {
+          "audit_sha256": "d1bf0f62b218404bd2cb33b036633c9713943f09b6cac849fc6f70a338345da4",
+          "owner_pull_request": 1,
+          "proposal_sha256": "abcc60df851fd23e509595ce5505ffdf5fbd22be2c725088eb171e98cb5e1484"
+        },
+        "nonvacuity": "The paper specifies nonempty input ranges for the displayed proposition.",
+        "preparer": "site-publication-00645f230d57c30f40f39e1c802884115c57d5b0",
+        "reviewer": "site-review-sb6lv2rDFpXzsVI7VNDHwVyUPe2F2E6f0ODvq9QvXZc",
+        "source_sha256": "be555f3f862fc1ec41c06b0251950771a9f43be154e8764749a4b8bf2c60d77e",
+        "target_digest": "da1eb3bcb59f8ce36eb63bc7cfce18b473c09d7f2da78725c2e9466672f013b1"
+      },
       "source": {
         "authors": [
           "Hei Chun Leung",
@@ -35,7 +59,7 @@
         "revision": "00645f230d57c30f40f39e1c802884115c57d5b0",
         "sha256": "be555f3f862fc1ec41c06b0251950771a9f43be154e8764749a4b8bf2c60d77e"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "da1eb3bcb59f8ce36eb63bc7cfce18b473c09d7f2da78725c2e9466672f013b1"
     }
   }
